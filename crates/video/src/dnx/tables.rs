@@ -83,7 +83,7 @@ pub(crate) const CIDS: [CidInfo; 20] = [
     hd(1259, Kind::Hd { width: 1440, height: 1080, interlaced: false, depth: 8, frame_size: 417792 }, &W_D_2, 1),
     hd(1260, Kind::Hd { width: 1440, height: 1080, interlaced: true, depth: 8, frame_size: 417792 }, &W_D_7, 1),
     ri(1270, 1835008, &W_D_11, 0),
-    ri(1271, 917504, &W_D_4, 0),
+    ri(1271, 917504, &W_D_1, 0),
     ri(1272, 917504, &W_D_3, 2),
     ri(1273, 606208, &W_D_2, 1),
     ri(1274, 188416, &W_D_2, 1),
